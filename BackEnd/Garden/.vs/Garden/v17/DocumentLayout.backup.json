@@ -1,0 +1,516 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\garden.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\garden.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.infrastructure\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|solutionrelative:garden.infrastructure\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.infrastructure\\gardendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|solutionrelative:garden.infrastructure\\gardendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.infrastructure\\garden.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|solutionrelative:garden.infrastructure\\garden.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.application\\handlers\\createclientehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|solutionrelative:garden.application\\handlers\\createclientehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.infrastructure\\queryservices\\clientequerydapperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|solutionrelative:garden.infrastructure\\queryservices\\clientequerydapperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D6E3F22-7A0C-4629-BB33-5842FBFE9921}|Garden.Api\\Garden.Api.csproj|solutionrelative:garden.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\entities\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\entities\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\entities\\itemdopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\entities\\itemdopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.infrastructure\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F03E40-8535-406D-8D3B-4C6EC9AD67A8}|Garden.Infrastructure\\Garden.Infrastructure.csproj|solutionrelative:garden.infrastructure\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\dtos\\createclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\dtos\\createclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.application\\applicationmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|solutionrelative:garden.application\\applicationmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.application\\commands\\createclientecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|solutionrelative:garden.application\\commands\\createclientecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|solutionrelative:garden.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.application\\garden.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1EF44DDB-7D46-40E8-936E-0AE8258C19A9}|Garden.Application\\Garden.Application.csproj|solutionrelative:garden.application\\garden.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\interfaces\\iclientequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\interfaces\\iclientequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|c:\\users\\leonardo\\documents\\projetogarden\\backend\\garden\\garden.domain\\garden.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{90425E29-6E00-4606-BFE5-FDAE17EF0E94}|Garden.Domain\\Garden.Domain.csproj|solutionrelative:garden.domain\\garden.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 448,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 654,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Garden.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Garden.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:22:50.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Garden.Api",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Garden.Api.csproj",
+              "RelativeDocumentMoniker": "Garden.Api\\Garden.Api.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Garden.Api.csproj",
+              "RelativeToolTip": "Garden.Api\\Garden.Api.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T14:08:23.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Garden.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Garden.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:53:21.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Garden.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\appsettings.json",
+              "RelativeToolTip": "Garden.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T02:23:56.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GardenDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\GardenDbContext.cs",
+              "RelativeDocumentMoniker": "Garden.Infrastructure\\GardenDbContext.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\GardenDbContext.cs",
+              "RelativeToolTip": "Garden.Infrastructure\\GardenDbContext.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:19:43.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Garden.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Program.cs",
+              "RelativeToolTip": "Garden.Api\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T02:32:06.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "Garden.Domain\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T01:26:49.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateClienteHandler.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Handlers\\CreateClienteHandler.cs",
+              "RelativeDocumentMoniker": "Garden.Application\\Handlers\\CreateClienteHandler.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Handlers\\CreateClienteHandler.cs",
+              "RelativeToolTip": "Garden.Application\\Handlers\\CreateClienteHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:36:54.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Pedido.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Entities\\Pedido.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Pedido.cs",
+              "RelativeToolTip": "Garden.Domain\\Entities\\Pedido.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIA0wBIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T21:48:21.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\Repositories\\ClienteRepository.cs",
+              "RelativeDocumentMoniker": "Garden.Infrastructure\\Repositories\\ClienteRepository.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\Repositories\\ClienteRepository.cs",
+              "RelativeToolTip": "Garden.Infrastructure\\Repositories\\ClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:56:27.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClienteQueryDapperService.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\QueryServices\\ClienteQueryDapperService.cs",
+              "RelativeDocumentMoniker": "Garden.Infrastructure\\QueryServices\\ClienteQueryDapperService.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\QueryServices\\ClienteQueryDapperService.cs",
+              "RelativeToolTip": "Garden.Infrastructure\\QueryServices\\ClienteQueryDapperService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:16:26.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "Garden.Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvxUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T21:37:20.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Garden.Api\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Garden.Api\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:08:06.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ItemDoPedido.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\ItemDoPedido.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Entities\\ItemDoPedido.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\ItemDoPedido.cs",
+              "RelativeToolTip": "Garden.Domain\\Entities\\ItemDoPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T21:48:57.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Garden.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Garden.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T23:11:11.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pagamento.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Pagamento.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Entities\\Pagamento.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Entities\\Pagamento.cs",
+              "RelativeToolTip": "Garden.Domain\\Entities\\Pagamento.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T21:49:40.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Garden.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\Garden.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Garden.Infrastructure\\Garden.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Infrastructure\\Garden.Infrastructure.csproj",
+              "RelativeToolTip": "Garden.Infrastructure\\Garden.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T03:49:58.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Interfaces\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Interfaces\\IClienteRepository.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Interfaces\\IClienteRepository.cs",
+              "RelativeToolTip": "Garden.Domain\\Interfaces\\IClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:47:53.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IClienteQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Interfaces\\IClienteQueryService.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\Interfaces\\IClienteQueryService.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Interfaces\\IClienteQueryService.cs",
+              "RelativeToolTip": "Garden.Domain\\Interfaces\\IClienteQueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:47:16.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateClienteDto.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\DTOs\\CreateClienteDto.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\DTOs\\CreateClienteDto.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\DTOs\\CreateClienteDto.cs",
+              "RelativeToolTip": "Garden.Domain\\DTOs\\CreateClienteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:45:46.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClienteDto.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\DTOs\\ClienteDto.cs",
+              "RelativeDocumentMoniker": "Garden.Domain\\DTOs\\ClienteDto.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\DTOs\\ClienteDto.cs",
+              "RelativeToolTip": "Garden.Domain\\DTOs\\ClienteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:44:00.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationMarker.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\ApplicationMarker.cs",
+              "RelativeDocumentMoniker": "Garden.Application\\ApplicationMarker.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\ApplicationMarker.cs",
+              "RelativeToolTip": "Garden.Application\\ApplicationMarker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:37:58.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateClienteCommand.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Commands\\CreateClienteCommand.cs",
+              "RelativeDocumentMoniker": "Garden.Application\\Commands\\CreateClienteCommand.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Commands\\CreateClienteCommand.cs",
+              "RelativeToolTip": "Garden.Application\\Commands\\CreateClienteCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:35:58.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Garden.Application\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "Garden.Application\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:22:31.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Garden.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Garden.Application.csproj",
+              "RelativeDocumentMoniker": "Garden.Application\\Garden.Application.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Application\\Garden.Application.csproj",
+              "RelativeToolTip": "Garden.Application\\Garden.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T03:21:38.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Garden.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Garden.Domain.csproj",
+              "RelativeDocumentMoniker": "Garden.Domain\\Garden.Domain.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Garden.Domain.csproj",
+              "RelativeToolTip": "Garden.Domain\\Garden.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T02:35:55.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 274,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 73,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

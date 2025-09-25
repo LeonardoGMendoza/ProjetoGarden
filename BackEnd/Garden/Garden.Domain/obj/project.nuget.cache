@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "bpLO4obIXSo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LEONARDO\\Documents\\ProjetoGarden\\BackEnd\\Garden\\Garden.Domain\\Garden.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LEONARDO\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
